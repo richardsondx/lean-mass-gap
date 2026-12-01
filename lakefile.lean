@@ -1,7 +1,7 @@
 import Lake
 open Lake DSL
 
-package lean-mass-gap where
+package «lean-mass-gap» where
   version := v!"0.1.0"
 
 -- No lean_lib: MassGap.lean and MassGap_axiom_check.lean are checked
